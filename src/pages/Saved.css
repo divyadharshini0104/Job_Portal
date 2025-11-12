@@ -1,0 +1,13 @@
+.saved h2 {
+  margin-bottom: 1rem;
+  color: #004aad;
+}
+
+.saved-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+.saved-list p {
+  color: #555;
+}

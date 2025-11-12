@@ -1,0 +1,62 @@
+.navbar {
+  position: fixed;   /* keeps it stuck at the top */
+  top: 0;            /* aligns to very top */
+  left: 0;           /* aligns to left edge */
+  width: 100%;       /* full width */
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #004aad;
+  padding: 1rem 2rem;
+  color: #fff;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  z-index: 1000;     /* stays above page content */
+}
+
+body {
+  margin: 0;
+  padding-top: 70px; /* prevent content from hiding under navbar */
+}
+
+.navbar h2 {
+  font-size: 1.5rem;
+  letter-spacing: 1px;
+}
+
+.navbar ul {
+  display: flex;
+  list-style: none;
+  gap: 1.5rem;
+}
+
+.navbar ul li a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.navbar ul li a:hover {
+  color: #ffd700;
+}
+
+.navbar h2 {
+  font-size: 1.5rem;
+  letter-spacing: 1px;
+}
+
+.navbar ul {
+  display: flex;
+  list-style: none;
+  gap: 1.5rem;
+}
+
+.navbar ul li a {
+  color: #fff;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.navbar ul li a:hover {
+  color: var(--accent);
+}

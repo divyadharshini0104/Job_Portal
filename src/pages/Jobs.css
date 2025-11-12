@@ -1,0 +1,58 @@
+.page h2 {
+  color: #004aad;
+  margin-bottom: 1.5rem;
+}
+
+.jobs .grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.5rem;
+}
+.jobs .grid p {
+  color: #555;
+}
+.jobs .grid p a {
+  color: #004aad;
+  text-decoration: none;
+}
+.jobs .grid p a:hover {
+  text-decoration: underline;
+}
+.jobs-container {
+  padding: 2rem;
+}
+
+.jobs-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.5rem;
+}
+
+.job-card {
+  background: #fff;
+  border-radius: 8px;
+  padding: 1.5rem;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease;
+}
+
+.job-card:hover {
+  transform: translateY(-5px);
+}
+
+.job-contact .btn {
+  display: inline-block;
+  margin-right: 0.5rem;
+  margin-top: 0.5rem;
+  padding: 0.4rem 0.8rem;
+  background: #004aad;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 5px;
+  font-size: 0.9rem;
+}
+
+.job-contact .btn:hover {
+  background: #ffd700;
+  color: #000;
+}
